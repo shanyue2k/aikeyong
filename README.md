@@ -35,6 +35,7 @@
 
 ### Claude
 - [Claude 官网入口与下载：网页版地址、电脑版和手机 App 官方渠道](https://aikeyong.com/claude/guanwang/)
+- [Claude Code 官网入口与下载：官方网址、桌面版、VS Code 插件与网页版](https://aikeyong.com/claude/claude-code-guanwang/)
 - [Claude Code 安装教程：Windows、Mac 安装命令、代理设置与国内使用限制](https://aikeyong.com/claude/claude-code-anzhuang/)
 - [Claude 国内能注册吗？地区限制、手机号验证与封号风险说明](https://aikeyong.com/claude/zhuce/)
 - [Claude 账号被封怎么办？常见原因、申诉方法与预防](https://aikeyong.com/claude/zhanghao-beifeng/)

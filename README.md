@@ -1,4 +1,4 @@
-# AI 用不了怎么办？ChatGPT、Codex、Claude、Gemini 问题汇总（2026）
+# AI 用不了怎么办？ChatGPT、Codex、Claude、Gemini、Antigravity 问题汇总（2026）
 
 > 网站：**[aikeyong.com（AI可用）](https://aikeyong.com/)** · 按报错信息查原因，一步步解决
 
@@ -14,6 +14,7 @@
 | Codex 报 `token exchange failed`、「当前客户端不在支持范围内」 | 终端连不上 OpenAI，或第三方平台限制 | [Codex 常见报错大全](https://aikeyong.com/codex/baocuo/) |
 | Gemini「不支持你所在的国家/地区」 | IP 或 Google 账号关联的国家 | [Gemini 提示所在地区不可用](https://aikeyong.com/gemini/diqu-bukeyong/) |
 | Google 账号「国家/地区版本：中国」 | 账号关联地区是中国 | [Gemini 怎么改地区](https://aikeyong.com/gemini/gai-diqu/) |
+| Antigravity「Your current account is not eligible」 | 账号地区或 IP 不符合条件 | [Antigravity 提示账号不符合条件怎么办](https://aikeyong.com/gemini/antigravity-diqu/) |
 | Netflix「您似乎在使用解锁器或代理」 | 节点不支持 Netflix 解锁 | [Netflix 显示代理错误怎么办](https://aikeyong.com/liumeiti/netflix-daili-cuowu/) |
 | TikTok「无网络连接」 | 节点地区或手机里的国内 SIM 卡 | [TikTok 显示无网络连接怎么办](https://aikeyong.com/liumeiti/tiktok-wuwangluo/) |
 
@@ -44,6 +45,8 @@
 - [Gemini 怎么改地区？Google 账号关联国家的查看与更改方法](https://aikeyong.com/gemini/gai-diqu/)
 - [手机上 Gemini 提示地区不支持怎么办？安卓、三星、iPhone 解决方法](https://aikeyong.com/gemini/shouji-diqu/)
 - [Gemini 打不开、一直加载怎么办？](https://aikeyong.com/gemini/dabukai/)
+- [Antigravity 官网入口与下载：谷歌反重力官方地址、Windows 和 Mac 安装方法](https://aikeyong.com/gemini/antigravity-guanwang/)
+- [Antigravity 提示账号不符合条件怎么办？not eligible、地区不可用的原因与解决](https://aikeyong.com/gemini/antigravity-diqu/)
 
 ### 流媒体
 - [Netflix 显示代理错误（M7111-1331-5059）怎么办？](https://aikeyong.com/liumeiti/netflix-daili-cuowu/)

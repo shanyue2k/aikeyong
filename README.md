@@ -61,7 +61,7 @@
 
 ChatGPT、Codex、Claude 都**不支持香港**，节点 IP 太脏还会被 1020 拦截。选机场要看三点：有没有美国、日本等支持地区的节点、IP 是否干净、线路是否稳定。整理好的名单见：
 
-👉 **[AI 机场推荐：适合 ChatGPT、Codex、Claude、Gemini 的 10 家机场](https://aikeyong.com/ai-jichang/)**
+👉 **[AI 机场推荐：适合 ChatGPT、Codex、Claude、Gemini 的 11 家机场](https://aikeyong.com/ai-jichang/)**
 
 ---
 

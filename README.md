@@ -15,6 +15,7 @@
 | Gemini「不支持你所在的国家/地区」 | IP 或 Google 账号关联的国家 | [Gemini 提示所在地区不可用](https://aikeyong.com/gemini/diqu-bukeyong/) |
 | Google 账号「国家/地区版本：中国」 | 账号关联地区是中国 | [Gemini 怎么改地区](https://aikeyong.com/gemini/gai-diqu/) |
 | Antigravity「Your current account is not eligible」 | 账号地区或 IP 不符合条件 | [Antigravity 提示账号不符合条件怎么办](https://aikeyong.com/gemini/antigravity-diqu/) |
+| Claude Code 报 `403 Request not allowed`、`Unable to connect` | 方案、地区或终端代理问题 | [Claude Code 常见报错大全](https://aikeyong.com/claude/claude-code-baocuo/) |
 | Netflix「您似乎在使用解锁器或代理」 | 节点不支持 Netflix 解锁 | [Netflix 显示代理错误怎么办](https://aikeyong.com/liumeiti/netflix-daili-cuowu/) |
 | TikTok「无网络连接」 | 节点地区或手机里的国内 SIM 卡 | [TikTok 显示无网络连接怎么办](https://aikeyong.com/liumeiti/tiktok-wuwangluo/) |
 
@@ -37,6 +38,7 @@
 - [Claude 官网入口与下载：网页版地址、电脑版和手机 App 官方渠道](https://aikeyong.com/claude/guanwang/)
 - [Claude Code 官网入口与下载：官方网址、桌面版、VS Code 插件与网页版](https://aikeyong.com/claude/claude-code-guanwang/)
 - [Claude Code 安装教程：Windows、Mac 安装命令、代理设置与国内使用限制](https://aikeyong.com/claude/claude-code-anzhuang/)
+- [Claude Code 常见报错大全：安装失败、403、Unable to connect、OAuth error 怎么办](https://aikeyong.com/claude/claude-code-baocuo/)
 - [Claude 国内能注册吗？地区限制、手机号验证与封号风险说明](https://aikeyong.com/claude/zhuce/)
 - [Claude 账号被封怎么办？常见原因、申诉方法与预防](https://aikeyong.com/claude/zhanghao-beifeng/)
 
@@ -48,6 +50,7 @@
 - [Gemini 打不开、一直加载怎么办？](https://aikeyong.com/gemini/dabukai/)
 - [Antigravity 官网入口与下载：谷歌反重力官方地址、Windows 和 Mac 安装方法](https://aikeyong.com/gemini/antigravity-guanwang/)
 - [Antigravity 提示账号不符合条件怎么办？not eligible、地区不可用的原因与解决](https://aikeyong.com/gemini/antigravity-diqu/)
+- [Antigravity CLI 安装与使用教程：agy 命令安装、登录、常用命令与国内使用](https://aikeyong.com/gemini/antigravity-cli/)
 
 ### 流媒体
 - [Netflix 显示代理错误（M7111-1331-5059）怎么办？](https://aikeyong.com/liumeiti/netflix-daili-cuowu/)

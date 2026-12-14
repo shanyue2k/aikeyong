@@ -33,6 +33,7 @@
 - [Codex 国内用不了怎么办？登录失败与地区不支持的完整解决办法](https://aikeyong.com/codex/guonei-yongbuliao/)
 - [Codex CLI 怎么设置代理？终端不走代理的解决办法（Windows / macOS）](https://aikeyong.com/codex/daili-shezhi/)
 - [Codex 常见报错大全：地区不支持、token exchange failed、客户端不在支持范围内](https://aikeyong.com/codex/baocuo/)
+- [Codex 价格、套餐与额度：Plus、Pro 能用多少，额度用完怎么办](https://aikeyong.com/codex/jiage/)
 
 ### Claude
 - [Claude 官网入口与下载：网页版地址、电脑版和手机 App 官方渠道](https://aikeyong.com/claude/guanwang/)
@@ -48,6 +49,7 @@
 - [Gemini 怎么改地区？Google 账号关联国家的查看与更改方法](https://aikeyong.com/gemini/gai-diqu/)
 - [手机上 Gemini 提示地区不支持怎么办？安卓、三星、iPhone 解决方法](https://aikeyong.com/gemini/shouji-diqu/)
 - [Gemini 打不开、一直加载怎么办？](https://aikeyong.com/gemini/dabukai/)
+- [Google 账号怎么注册？国内手机号能不能用，「此电话号码无法用于进行验证」怎么办](https://aikeyong.com/gemini/google-zhuce/)
 - [Antigravity 官网入口与下载：谷歌反重力官方地址、Windows 和 Mac 安装方法](https://aikeyong.com/gemini/antigravity-guanwang/)
 - [Antigravity 提示账号不符合条件怎么办？not eligible、地区不可用的原因与解决](https://aikeyong.com/gemini/antigravity-diqu/)
 - [Antigravity CLI 安装与使用教程：agy 命令安装、登录、常用命令与国内使用](https://aikeyong.com/gemini/antigravity-cli/)

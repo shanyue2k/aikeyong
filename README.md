@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | `Unsupported country, region, or territory` | IP 在不支持的地区（含香港） | [ChatGPT 提示地区不支持怎么办](https://aikeyong.com/chatgpt/diqu-bu-zhichi/) |
 | `Access denied` / `Error code 1020` | 节点 IP 被 Cloudflare 拦截 | [ChatGPT 显示 Access denied 怎么办](https://aikeyong.com/chatgpt/access-denied/) |
+| ChatGPT `Something went wrong`、`A network error occurred`、一直转圈 | 服务器临时故障、节点不稳定或浏览器问题 | [ChatGPT 常见报错大全](https://aikeyong.com/chatgpt/baocuo/) |
 | Codex 登录报 `unsupported_country_region_territory` | 浏览器走了代理，终端没走 | [Codex 国内用不了怎么办](https://aikeyong.com/codex/guonei-yongbuliao/) |
 | Codex 报 `token exchange failed`、「当前客户端不在支持范围内」 | 终端连不上 OpenAI，或第三方平台限制 | [Codex 常见报错大全](https://aikeyong.com/codex/baocuo/) |
 | Gemini「不支持你所在的国家/地区」 | IP 或 Google 账号关联的国家 | [Gemini 提示所在地区不可用](https://aikeyong.com/gemini/diqu-bukeyong/) |
@@ -27,6 +28,7 @@
 - [ChatGPT 注册教程：邮箱、Google 账号注册步骤与常见报错](https://aikeyong.com/chatgpt/zhuce/)
 - [ChatGPT 提示地区不支持怎么办？原因与 6 步解决办法](https://aikeyong.com/chatgpt/diqu-bu-zhichi/)
 - [ChatGPT 显示 Access denied（错误 1020）怎么办？](https://aikeyong.com/chatgpt/access-denied/)
+- [ChatGPT 常见报错大全：Something went wrong、Network error、一直转圈怎么办](https://aikeyong.com/chatgpt/baocuo/)
 
 ### Codex
 - [Codex 安装教程：Windows、Mac 安装命令、登录方法与基本用法](https://aikeyong.com/codex/anzhuang/)
@@ -47,12 +49,14 @@
 - [Gemini 官网入口与下载：网页版地址、电脑版和手机 App](https://aikeyong.com/gemini/guanwang/)
 - [Gemini 提示所在地区不可用怎么办？IP 与 Google 账号地区的排查方法](https://aikeyong.com/gemini/diqu-bukeyong/)
 - [Gemini 怎么改地区？Google 账号关联国家的查看与更改方法](https://aikeyong.com/gemini/gai-diqu/)
+- [Gemini 改哪个地区好？美国、日本、台湾、香港、澳门怎么选](https://aikeyong.com/gemini/xuan-diqu/)
 - [手机上 Gemini 提示地区不支持怎么办？安卓、三星、iPhone 解决方法](https://aikeyong.com/gemini/shouji-diqu/)
 - [Gemini 打不开、一直加载怎么办？](https://aikeyong.com/gemini/dabukai/)
 - [Google 账号怎么注册？国内手机号能不能用，「此电话号码无法用于进行验证」怎么办](https://aikeyong.com/gemini/google-zhuce/)
 - [Antigravity 官网入口与下载：谷歌反重力官方地址、Windows 和 Mac 安装方法](https://aikeyong.com/gemini/antigravity-guanwang/)
 - [Antigravity 提示账号不符合条件怎么办？not eligible、地区不可用的原因与解决](https://aikeyong.com/gemini/antigravity-diqu/)
 - [Antigravity CLI 安装与使用教程：agy 命令安装、登录、常用命令与国内使用](https://aikeyong.com/gemini/antigravity-cli/)
+- [Antigravity 怎么用？谷歌反重力新手入门教程：建项目、选模型、看计划、设权限](https://aikeyong.com/gemini/antigravity-shiyong/)
 
 ### 流媒体
 - [Netflix 显示代理错误（M7111-1331-5059）怎么办？](https://aikeyong.com/liumeiti/netflix-daili-cuowu/)
@@ -66,7 +70,7 @@
 
 ChatGPT、Codex、Claude 都**不支持香港**，节点 IP 太脏还会被 1020 拦截。选机场要看三点：有没有美国、日本等支持地区的节点、IP 是否干净、线路是否稳定。整理好的名单见：
 
-👉 **[AI 机场推荐：适合 ChatGPT、Codex、Claude、Gemini 的 11 家机场](https://aikeyong.com/ai-jichang/)**
+👉 **[AI 机场推荐：适合 ChatGPT、Codex、Claude、Gemini 的 10 家机场](https://aikeyong.com/ai-jichang/)**
 
 ---
 

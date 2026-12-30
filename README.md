@@ -27,6 +27,7 @@
 - [ChatGPT 下载教程：Windows、Mac 电脑版与 iPhone、安卓 App](https://aikeyong.com/chatgpt/app-xiazai/)
 - [ChatGPT 注册教程：邮箱、Google 账号注册步骤与常见报错](https://aikeyong.com/chatgpt/zhuce/)
 - [ChatGPT 提示地区不支持怎么办？原因与 6 步解决办法](https://aikeyong.com/chatgpt/diqu-bu-zhichi/)
+- [手机上 ChatGPT 提示地区不支持怎么办？安卓、iPhone 解决方法](https://aikeyong.com/chatgpt/shouji-diqu/)
 - [ChatGPT 显示 Access denied（错误 1020）怎么办？](https://aikeyong.com/chatgpt/access-denied/)
 - [ChatGPT 常见报错大全：Something went wrong、Network error、一直转圈怎么办](https://aikeyong.com/chatgpt/baocuo/)
 
@@ -54,6 +55,7 @@
 - [Gemini 打不开、一直加载怎么办？](https://aikeyong.com/gemini/dabukai/)
 - [Google 账号怎么注册？国内手机号能不能用，「此电话号码无法用于进行验证」怎么办](https://aikeyong.com/gemini/google-zhuce/)
 - [Antigravity 官网入口与下载：谷歌反重力官方地址、Windows 和 Mac 安装方法](https://aikeyong.com/gemini/antigravity-guanwang/)
+- [Antigravity 下载不了、安装失败、登录一直转圈怎么办？谷歌反重力常见安装问题](https://aikeyong.com/gemini/antigravity-xiazai-shibai/)
 - [Antigravity 提示账号不符合条件怎么办？not eligible、地区不可用的原因与解决](https://aikeyong.com/gemini/antigravity-diqu/)
 - [Antigravity CLI 安装与使用教程：agy 命令安装、登录、常用命令与国内使用](https://aikeyong.com/gemini/antigravity-cli/)
 - [Antigravity 怎么用？谷歌反重力新手入门教程：建项目、选模型、看计划、设权限](https://aikeyong.com/gemini/antigravity-shiyong/)

@@ -1,4 +1,4 @@
-# AI 用不了怎么办？ChatGPT、Codex、Claude、Gemini、Antigravity 问题汇总（2026）
+# AI 用不了怎么办？ChatGPT、Codex、Claude、Gemini、Antigravity 问题汇总（2027）
 
 > 网站：**[aikeyong.com（AI可用）](https://aikeyong.com/)** · 按报错信息查原因，一步步解决
 
